@@ -1,2 +1,2 @@
-import { postType } from "./postType"
-export const schemaTypes = [postType]
+import {portfolioType} from './portfolio'
+export const schemaTypes = [portfolioType]

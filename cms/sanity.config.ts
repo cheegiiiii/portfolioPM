@@ -5,9 +5,9 @@ import {schemaTypes} from './schemaTypes'
 
 export default defineConfig({
   name: 'default',
-  title: 'portfolio',
+  title: 'Portfolio Studio',
 
-  projectId: '29dt7w4n',
+  projectId: '29dt7w4n', 
   dataset: 'production',
 
   plugins: [structureTool(), visionTool()],
